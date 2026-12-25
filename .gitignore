@@ -1,0 +1,10 @@
+.venv/
+build/
+dist/
+*.spec
+__pycache__/
+# models are never committed
+*.stl
+*.STL
+*.step
+*.stp

@@ -1,0 +1,7 @@
+manifold3d
+trimesh
+numpy
+scipy
+scikit-image
+fast-simplification
+networkx
